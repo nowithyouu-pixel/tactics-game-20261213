@@ -1,0 +1,6 @@
+[
+  { "name": "1-start.png", "query": "?shot=start" },
+  { "name": "2-play.png", "query": "?shot=play" },
+  { "name": "3-combat.png", "query": "?shot=combat" },
+  { "name": "4-end.png", "query": "?shot=end" }
+]
